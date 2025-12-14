@@ -1,0 +1,64 @@
+﻿@model List<FinalExam.Models.Tugas>
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between mb-3">
+        <h2>My Tasks</h2>
+        <a class="btn btn-primary" href="/Tugas/Create">+ Add Task</a>
+    </div>
+
+    <table class="table table-hover table-bordered">
+        <thead class="table-light">
+            <tr>
+                <th style="width:230px;">Title</th>
+                <th style="width:180px;">Course</th>
+                <th style="width:350px;">Description</th>
+                <th style="width:150px;">Deadline</th>
+                <th style="width:120px;">Status</th>
+                <th style="width:120px;">File</th>
+                <th style="width:180px;">Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.JudulTugas</td>
+                    <td>@item.MataKuliah.NamaMatkul</td>
+                    <td>@item.Deskripsi</td>
+                    <td>@item.Deadline.ToString("dd MMM yyyy")</td>
+                    <td>
+                        @{
+                            var statusText = item.Status switch
+                            {
+                                "belum" => "Not Started",
+                                "sedang" => "In Progress",
+                                "selesai" => "Completed",
+                                _ => item.Status
+                            };
+                        }
+                        @statusText
+                    </td>
+                    <td>
+                        @if (!string.IsNullOrEmpty(item.FilePath))
+                        {
+                            <a href="@item.FilePath" target="_blank">Download</a>
+                        }
+                        else
+                        {
+                            <span class="text-muted">No file</span>
+                        }
+                    </td>
+                    <td>
+                        <a class="btn btn-sm btn-warning" href="/Tugas/Edit/@item.Id">Edit</a>
+                        <form method="post" action="/Tugas/Delete/@item.Id" class="d-inline">
+                            <button class="btn btn-sm btn-danger"
+                                    onclick="return confirm('Delete this task?')">
+                                Delete
+                            </button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

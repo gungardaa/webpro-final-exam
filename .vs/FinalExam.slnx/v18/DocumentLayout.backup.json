@@ -1,0 +1,542 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Migrations\\20251214152501_MakeFilePathNullable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FinalExam\\Migrations\\20251214152501_MakeFilePathNullable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\controllers\\tugascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\controllers\\tugascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\controllers\\statistikcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\controllers\\statistikcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\models\\tugas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\models\\tugas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\models\\statistiktugas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\models\\statistiktugas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\controllers\\matakuliahcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\controllers\\matakuliahcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\views\\matakuliah\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\views\\matakuliah\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\views\\matakuliah\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\views\\matakuliah\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\models\\matakuliah.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\models\\matakuliah.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\views\\tugas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\views\\tugas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\views\\statistik\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\views\\statistik\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\views\\matakuliah\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\views\\matakuliah\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\views\\tugas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\views\\tugas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\views\\tugas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\views\\tugas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/FinalExamDB/True/SqlTable/dbo.Tugas.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/FinalExamDB/True/SqlTable/dbo.MataKuliah.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\migrations\\20251209074356_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\migrations\\20251209074356_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|d:\\documents\\coding\\pemrograman web\\finalexam\\finalexam\\finalexam\\finalexam.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{36A41BBE-9255-7D4B-E981-95F7D5BCC03E}|FinalExam\\FinalExam.csproj|solutionrelative:finalexam\\finalexam.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20251214152501_MakeFilePathNullable.cs",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Migrations\\20251214152501_MakeFilePathNullable.cs",
+              "RelativeDocumentMoniker": "FinalExam\\Migrations\\20251214152501_MakeFilePathNullable.cs",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Migrations\\20251214152501_MakeFilePathNullable.cs",
+              "RelativeToolTip": "FinalExam\\Migrations\\20251214152501_MakeFilePathNullable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T15:25:01.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "FinalExam\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "FinalExam\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-14T15:07:07.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "FinalExam\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "FinalExam\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T10:26:15.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StatistikTugas.cs",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Models\\StatistikTugas.cs",
+              "RelativeDocumentMoniker": "FinalExam\\Models\\StatistikTugas.cs",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Models\\StatistikTugas.cs",
+              "RelativeToolTip": "FinalExam\\Models\\StatistikTugas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T07:40:10.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "FinalExam\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "FinalExam\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T10:25:00.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Tugas.cs",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Models\\Tugas.cs",
+              "RelativeDocumentMoniker": "FinalExam\\Models\\Tugas.cs",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Models\\Tugas.cs",
+              "RelativeToolTip": "FinalExam\\Models\\Tugas.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAYwB4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T07:39:50.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TugasController.cs",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Controllers\\TugasController.cs",
+              "RelativeDocumentMoniker": "FinalExam\\Controllers\\TugasController.cs",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Controllers\\TugasController.cs",
+              "RelativeToolTip": "FinalExam\\Controllers\\TugasController.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAYwFMAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T08:43:19.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StatistikController.cs",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Controllers\\StatistikController.cs",
+              "RelativeDocumentMoniker": "FinalExam\\Controllers\\StatistikController.cs",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Controllers\\StatistikController.cs",
+              "RelativeToolTip": "FinalExam\\Controllers\\StatistikController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T10:05:38.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Models\\User.cs",
+              "RelativeDocumentMoniker": "FinalExam\\Models\\User.cs",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Models\\User.cs",
+              "RelativeToolTip": "FinalExam\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T07:38:51.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "FinalExam\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "FinalExam\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAwDEAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T08:02:28.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "FinalExam\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "FinalExam\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T08:03:08.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MataKuliahController.cs",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Controllers\\MataKuliahController.cs",
+              "RelativeDocumentMoniker": "FinalExam\\Controllers\\MataKuliahController.cs",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Controllers\\MataKuliahController.cs",
+              "RelativeToolTip": "FinalExam\\Controllers\\MataKuliahController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwBgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T08:28:25.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Views\\MataKuliah\\Edit.cshtml",
+              "RelativeDocumentMoniker": "FinalExam\\Views\\MataKuliah\\Edit.cshtml",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Views\\MataKuliah\\Edit.cshtml",
+              "RelativeToolTip": "FinalExam\\Views\\MataKuliah\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T08:33:20.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Views\\MataKuliah\\Create.cshtml",
+              "RelativeDocumentMoniker": "FinalExam\\Views\\MataKuliah\\Create.cshtml",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Views\\MataKuliah\\Create.cshtml",
+              "RelativeToolTip": "FinalExam\\Views\\MataKuliah\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T08:32:47.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MataKuliah.cs",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Models\\MataKuliah.cs",
+              "RelativeDocumentMoniker": "FinalExam\\Models\\MataKuliah.cs",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Models\\MataKuliah.cs",
+              "RelativeToolTip": "FinalExam\\Models\\MataKuliah.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T07:39:16.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Program.cs",
+              "RelativeDocumentMoniker": "FinalExam\\Program.cs",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Program.cs",
+              "RelativeToolTip": "FinalExam\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T07:26:30.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Views\\Tugas\\Index.cshtml",
+              "RelativeDocumentMoniker": "FinalExam\\Views\\Tugas\\Index.cshtml",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Views\\Tugas\\Index.cshtml",
+              "RelativeToolTip": "FinalExam\\Views\\Tugas\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T09:49:00.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Views\\Statistik\\Index.cshtml",
+              "RelativeDocumentMoniker": "FinalExam\\Views\\Statistik\\Index.cshtml",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Views\\Statistik\\Index.cshtml",
+              "RelativeToolTip": "FinalExam\\Views\\Statistik\\Index.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAswBYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T10:06:22.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Views\\MataKuliah\\Index.cshtml",
+              "RelativeDocumentMoniker": "FinalExam\\Views\\MataKuliah\\Index.cshtml",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Views\\MataKuliah\\Index.cshtml",
+              "RelativeToolTip": "FinalExam\\Views\\MataKuliah\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T08:32:24.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "FinalExam\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "FinalExam\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T10:55:50.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Views\\Auth\\Register.cshtml",
+              "RelativeDocumentMoniker": "FinalExam\\Views\\Auth\\Register.cshtml",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Views\\Auth\\Register.cshtml",
+              "RelativeToolTip": "FinalExam\\Views\\Auth\\Register.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAswCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T08:05:21.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "FinalExam\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "FinalExam\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAswCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T08:05:46.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "FinalExam\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "FinalExam\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T08:38:29.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Views\\Tugas\\Create.cshtml",
+              "RelativeDocumentMoniker": "FinalExam\\Views\\Tugas\\Create.cshtml",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Views\\Tugas\\Create.cshtml",
+              "RelativeToolTip": "FinalExam\\Views\\Tugas\\Create.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAswCMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T08:45:01.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Views\\Tugas\\Edit.cshtml",
+              "RelativeDocumentMoniker": "FinalExam\\Views\\Tugas\\Edit.cshtml",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Views\\Tugas\\Edit.cshtml",
+              "RelativeToolTip": "FinalExam\\Views\\Tugas\\Edit.cshtml",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAswDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T09:54:48.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "dbo.Tugas.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/FinalExamDB/True/SqlTable/dbo.Tugas.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/FinalExamDB/True/SqlTable/dbo.Tugas.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-14T09:05:04.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "dbo.MataKuliah.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/FinalExamDB/True/SqlTable/dbo.MataKuliah.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/FinalExamDB/True/SqlTable/dbo.MataKuliah.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-14T08:38:03.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\appsettings.json",
+              "RelativeDocumentMoniker": "FinalExam\\appsettings.json",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\appsettings.json",
+              "RelativeToolTip": "FinalExam\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-14T07:24:21.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "FinalExam\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "FinalExam\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T07:32:21.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20251209074356_InitialCreate.cs",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Migrations\\20251209074356_InitialCreate.cs",
+              "RelativeDocumentMoniker": "FinalExam\\Migrations\\20251209074356_InitialCreate.cs",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Migrations\\20251209074356_InitialCreate.cs",
+              "RelativeToolTip": "FinalExam\\Migrations\\20251209074356_InitialCreate.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAswDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T07:43:57.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "FinalExam\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "FinalExam\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T07:49:48.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "FinalExam.csproj",
+              "DocumentMoniker": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\FinalExam.csproj",
+              "RelativeDocumentMoniker": "FinalExam\\FinalExam.csproj",
+              "ToolTip": "D:\\Documents\\Coding\\Pemrograman Web\\FinalExam\\FinalExam\\FinalExam\\FinalExam.csproj",
+              "RelativeToolTip": "FinalExam\\FinalExam.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-14T07:23:20.089Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+﻿@model FinalExam.Models.Tugas
+
+<div class="container mt-4">
+    <h2>Edit Task</h2>
+
+    <div class="card shadow-sm">
+        <div class="card-body">
+            <form method="post" enctype="multipart/form-data">
+                <input type="hidden" asp-for="Id" />
+
+                <div class="mb-3">
+                    <label>Course</label>
+                    <select asp-for="MataKuliahId"
+                            asp-items="ViewBag.MataKuliah"
+                            class="form-control"></select>
+                </div>
+
+                <div class="mb-3">
+                    <label>Task Title</label>
+                    <input asp-for="JudulTugas" class="form-control" />
+                </div>
+
+                <div class="mb-3">
+                    <label>Description</label>
+                    <textarea asp-for="Deskripsi" class="form-control"></textarea>
+                </div>
+
+                <div class="mb-3">
+                    <label>Deadline</label>
+                    <input asp-for="Deadline" type="date" class="form-control" />
+                </div>
+
+                <div class="mb-3">
+                    <label>Status</label>
+                    <select asp-for="Status" class="form-control">
+                        <option value="belum">Not Started</option>
+                        <option value="sedang">In Progress</option>
+                        <option value="selesai">Completed</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label>Replace File (optional)</label>
+                    <input type="file" name="uploadedFile" class="form-control" />
+                </div>
+
+                @if (!string.IsNullOrEmpty(Model.FilePath))
+                {
+                    <p>
+                        Current file:
+                        <a href="@Model.FilePath" target="_blank">Download</a>
+                    </p>
+                }
+
+                <button class="btn btn-primary">Update</button>
+                <a href="/Tugas" class="btn btn-secondary ms-2">Cancel</a>
+            </form>
+        </div>
+    </div>
+</div>

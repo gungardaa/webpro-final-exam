@@ -1,0 +1,32 @@
+﻿@model FinalExam.Models.MataKuliah
+
+@{
+    ViewData["Title"] = "Edit Course";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-4">Edit Course</h2>
+
+    <div class="card shadow-sm">
+        <div class="card-body">
+            <form method="post">
+                <input type="hidden" asp-for="Id" />
+
+                <div class="mb-3">
+                    <label class="form-label">Course Code</label>
+                    <input asp-for="KodeMatkul" class="form-control" />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Course Name</label>
+                    <input asp-for="NamaMatkul" class="form-control" />
+                </div>
+
+                <button class="btn btn-primary">Update</button>
+                <a href="/MataKuliah" class="btn btn-secondary ms-2">
+                    Cancel
+                </a>
+            </form>
+        </div>
+    </div>
+</div>

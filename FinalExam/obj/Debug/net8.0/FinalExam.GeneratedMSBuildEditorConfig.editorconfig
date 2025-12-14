@@ -1,0 +1,87 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = FinalExam
+build_property.RootNamespace = FinalExam
+build_property.ProjectDir = D:\Documents\Coding\Pemrograman Web\FinalExam\FinalExam\FinalExam\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\Documents\Coding\Pemrograman Web\FinalExam\FinalExam\FinalExam
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/Documents/Coding/Pemrograman Web/FinalExam/FinalExam/FinalExam/Views/Auth/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXV0aFxMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Documents/Coding/Pemrograman Web/FinalExam/FinalExam/FinalExam/Views/Auth/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXV0aFxSZWdpc3Rlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Documents/Coding/Pemrograman Web/FinalExam/FinalExam/FinalExam/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Documents/Coding/Pemrograman Web/FinalExam/FinalExam/FinalExam/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Documents/Coding/Pemrograman Web/FinalExam/FinalExam/FinalExam/Views/MataKuliah/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWF0YUt1bGlhaFxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Documents/Coding/Pemrograman Web/FinalExam/FinalExam/FinalExam/Views/MataKuliah/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWF0YUt1bGlhaFxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Documents/Coding/Pemrograman Web/FinalExam/FinalExam/FinalExam/Views/MataKuliah/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWF0YUt1bGlhaFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Documents/Coding/Pemrograman Web/FinalExam/FinalExam/FinalExam/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Documents/Coding/Pemrograman Web/FinalExam/FinalExam/FinalExam/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Documents/Coding/Pemrograman Web/FinalExam/FinalExam/FinalExam/Views/Statistik/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3RhdGlzdGlrXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Documents/Coding/Pemrograman Web/FinalExam/FinalExam/FinalExam/Views/Tugas/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHVnYXNcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Documents/Coding/Pemrograman Web/FinalExam/FinalExam/FinalExam/Views/Tugas/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHVnYXNcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Documents/Coding/Pemrograman Web/FinalExam/FinalExam/FinalExam/Views/Tugas/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHVnYXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Documents/Coding/Pemrograman Web/FinalExam/FinalExam/FinalExam/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Documents/Coding/Pemrograman Web/FinalExam/FinalExam/FinalExam/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Documents/Coding/Pemrograman Web/FinalExam/FinalExam/FinalExam/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-8w9rour2rs

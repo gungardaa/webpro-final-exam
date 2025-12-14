@@ -1,0 +1,36 @@
+﻿@model FinalExam.Models.StatistikTugas
+
+<div class="container mt-4">
+    <h2>Task Statistics</h2>
+
+    <div class="row mt-3">
+        <div class="col-md-4">
+            <div class="card text-white bg-primary mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">Total Tasks</h5>
+                    <p class="card-text display-4">@Model.TotalTugas</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card text-white bg-success mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">Completed Tasks</h5>
+                    <p class="card-text display-4">@Model.TugasSelesai</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card text-white bg-warning mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">Pending Tasks</h5>
+                    <p class="card-text display-4">@Model.TugasBelum</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <p class="text-muted">Last updated: @Model.UpdatedAt.ToString("dd MMM yyyy HH:mm")</p>
+</div>
